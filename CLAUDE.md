@@ -66,3 +66,7 @@
 ## Öffentlich — Vorsicht
 - Public Repo mit GitHub Pages. Keine personenbezogenen Daten (auch nicht in
   Testfixtures/Beispieldaten innerhalb eines Werkzeugs).
+
+## Tabletklasse (tabletklasse-workshop.html, tablet-coach.html)
+- Gebaut aus dem Repo Klassenleitung: `tabletklasse/allgemein/build_allgemein.py` (nie hier von Hand ändern).
+- Lädt Google Fonts (Baloo 2, Orbitron, Share Tech Mono) mit Systemschrift-Rückfall, wie die training-Trainer.
