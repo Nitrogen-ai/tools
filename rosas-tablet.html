@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Novas Tablet im All</title>
+<title>Rosas Tablet im All</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Orbitron:wght@500;700;900&family=Share+Tech+Mono&display=swap">
 <!--
-  Novas Tablet · klassenneutrales Übungsspiel zum Workshop Tabletklasse.
+  Rosas Tablet · klassenneutrales Übungsspiel zum Workshop Tabletklasse.
   Tisch 1A Google im Browser ODER Tisch 1B Google-Apps + GoodNotes am Tablet, Tisch 2 GoodNotes-Werkzeugleiste 1–24,
   Tisch 3 Regelwerkstatt (nur Hilfe für die Gruppenarbeit, zählt nicht fürs Zertifikat), Zertifikat als PDF.
-  Abgeleitet aus tabletklasse/rosas-tablet.src.html. Quelle: tabletklasse/allgemein/tablet-coach.src.html,
-  Ausgabe ~/Schule/tools/tablet-coach.html via allgemein/build_allgemein.py. Nie die Ausgabe von Hand bearbeiten.
+  Abgeleitet aus tabletklasse/rosas-tablet.src.html. Quelle: tabletklasse/allgemein/rosas-tablet.src.html,
+  Ausgabe ~/Schule/tools/rosas-tablet.html via allgemein/build_allgemein.py. Nie die Ausgabe von Hand bearbeiten.
 -->
 <style>
 :root{
@@ -373,7 +373,7 @@ input[type=text]{background:#0a1028;color:#fff;border-color:var(--cyan);font-fam
 </style>
 </head>
 <body>
-<div id="turn"><p>Bitte das Tablet quer halten.<br>Novas Tablet ist für das Querformat gebaut.</p></div>
+<div id="turn"><p>Bitte das Tablet quer halten.<br>Rosas Tablet ist für das Querformat gebaut.</p></div>
 <div id="stage">
   <canvas id="cv" class="room" aria-label="Klassenzimmer der Tabletklasse mit vier Tischen"></canvas>
   <div id="top" class="ui">
@@ -388,9 +388,9 @@ input[type=text]{background:#0a1028;color:#fff;border-color:var(--cyan);font-fam
 
   <div id="start" class="ui card">
     <div class="kicker">Workshop Tabletklasse · Raumstation</div>
-    <h1>Novas Tablet</h1>
-    <p>Nova zeigt dir das Klassenzimmer der Tabletklasse. An <b>Tisch 1</b> übst du Google Classroom, Docs, Sheets und Präsentationen, und zwar wahlweise <b>1A (Browser)</b> oder <b>1B (Tablet)</b> mit den installierten Apps und GoodNotes. An <b>Tisch 2</b> lernst du alle Werkzeuge von GoodNotes kennen. <b>Tisch 3</b> hilft eurer Gruppe bei den Klassenregeln. Am Ende bekommst du dein Zertifikat als PDF für die Abgabe im Classroom.</p>
-    <p><small><b>Tippen:</b> gehen, Tisch öffnen, Nova um Rat fragen · <b>Tastatur:</b> Tab wählt, Enter öffnet, Esc führt zurück</small></p>
+    <h1>Rosas Tablet</h1>
+    <p>Rosa zeigt dir das Klassenzimmer der Tabletklasse. An <b>Tisch 1</b> übst du Google Classroom, Docs, Sheets und Präsentationen, und zwar wahlweise <b>1A (Browser)</b> oder <b>1B (Tablet)</b> mit den installierten Apps und GoodNotes. An <b>Tisch 2</b> lernst du alle Werkzeuge von GoodNotes kennen. <b>Tisch 3</b> hilft eurer Gruppe bei den Klassenregeln. Am Ende bekommst du dein Zertifikat als PDF für die Abgabe im Classroom.</p>
+    <p><small><b>Tippen:</b> gehen, Tisch öffnen, Rosa um Rat fragen · <b>Tastatur:</b> Tab wählt, Enter öffnet, Esc führt zurück</small></p>
     <div class="names">
       <label for="vn">Vorname</label><label for="nn">Nachname</label>
       <input type="text" id="vn" autocomplete="off" maxlength="40" placeholder="z. B. Mila">
@@ -407,7 +407,7 @@ input[type=text]{background:#0a1028;color:#fff;border-color:var(--cyan);font-fam
         <div id="simWrap"><div class="tabframe"><div id="sim"></div></div></div>
         <div id="simMsg" aria-live="polite"></div>
         <div id="wsLeft" hidden></div>
-        <canvas id="gcv" width="1400" height="874" aria-label="GoodNotes-Werkzeugleiste mit Nummern 1 bis 24, Nova zeigt auf das aktuelle Werkzeug"></canvas>
+        <canvas id="gcv" width="1400" height="874" aria-label="GoodNotes-Werkzeugleiste mit Nummern 1 bis 24, Rosa zeigt auf das aktuelle Werkzeug"></canvas>
         <div id="stCap"></div>
       </div>
       <div class="st-right" id="panel"></div>
@@ -501,7 +501,7 @@ const GOOGLE = [
      { q:'Welche fünf Dateien gebt ihr in dieser Aufgabe ab?', opts:[
       { t:'Klassenregeln (unterschrieben), Zertifikat, Text, Präsentation, Tabelle', ok:1, erkl:'Genau diese fünf Dateien, jeweils richtig benannt.' },
       { t:'Klassenregeln (unterschrieben), Zertifikat, Text, Präsentation, Foto', why:'Ein Foto wird nicht verlangt. Gesucht ist eine Tabellenkalkulation.' },
-      { t:'Klassenregeln (unterschrieben), Regelplakat, Text, Präsentation, Tabelle', why:'Das Regelplakat hängt im Klassenraum. Abgegeben wird dein Zertifikat von Novas Tablet.' },
+      { t:'Klassenregeln (unterschrieben), Regelplakat, Text, Präsentation, Tabelle', why:'Das Regelplakat hängt im Klassenraum. Abgegeben wird dein Zertifikat von Rosas Tablet.' },
       { t:'Stundenplan (ausgefüllt), Zertifikat, Text, Präsentation, Tabelle', why:'Ein Stundenplan wird nicht verlangt, wohl aber die unterschriebenen Klassenregeln.' }] }] },
   { id:'namen', short:'Richtig benennen', title:'Dateien richtig benennen',
     rosa:'Ordnung ist das halbe Tabletleben! Jede Datei bekommt einen Namen nach der Regel Jahr-Monat-Tag-Inhalt-Name.',
@@ -845,7 +845,7 @@ const WERK = [
 ];
 
 // ---------- Zustand ----------
-const SAVE_KEY = 'novas-tablet-v1', PREF_KEY = 'novas-tablet-prefs';
+const SAVE_KEY = 'rosas-tablet-allgemein-v1', PREF_KEY = 'rosas-tablet-prefs';
 function fresh(){ return { vn:'', nn:'', intro:false, g:0, gn:0, done:{}, check:{}, sim:{}, mc:{}, tips:{}, cert:false, ended:false, werk:{ gruppe:'', n:{} } }; }
 let G = fresh();
 try { const t = localStorage.getItem(SAVE_KEY); if (t) G = Object.assign(fresh(), JSON.parse(t)); } catch (e) {}
@@ -1140,7 +1140,7 @@ function openStation(st){
 function showTask(){
   if (cur === 3){ renderWerkLeft(); renderWerk(); $('#panel').scrollTop = 0; return; }
   if (isT1(cur)) simReset();
-  if (cur === 1){ gnRosa.tx = gnX(GN[ti]); gnRosa.walking = Math.abs(gnRosa.tx - gnRosa.x) > 2; $('#stCap').innerHTML = `Nova steht bei <b>${esc(GN[ti].n)} · ${esc(GN[ti].name)}</b>. Probiere das Werkzeug gleichzeitig auf deinem Tablet in GoodNotes aus.`; }
+  if (cur === 1){ gnRosa.tx = gnX(GN[ti]); gnRosa.walking = Math.abs(gnRosa.tx - gnRosa.x) > 2; $('#stCap').innerHTML = `Rosa steht bei <b>${esc(GN[ti].n)} · ${esc(GN[ti].name)}</b>. Probiere das Werkzeug gleichzeitig auf deinem Tablet in GoodNotes aus.`; }
   renderPanel(); $('#panel').scrollTop = 0;
 }
 async function closeStation(){
@@ -1194,7 +1194,7 @@ function renderPanel(){
     return `<button data-go="${i}" class="${i === ti ? 'on' : d ? 'done' : ''}"${av ? '' : ' disabled'} title="${esc(st !== 1 ? x.title : x.name)}">${d ? '✓ ' : ''}${esc(lab)}</button>`;
   }).join('') + '</div>';
   h += `<h3>${st === 1 ? '<span class="nr">' + esc(t.n) + '</span>' : ''}${esc(st !== 1 ? t.title : t.name)}</h3>`;
-  if (t.rosa) h += `<div class="ctx"><b class="who">Nova:</b> ${fmt(t.rosa)}</div>`;
+  if (t.rosa) h += `<div class="ctx"><b class="who">Rosa:</b> ${fmt(t.rosa)}</div>`;
   h += `<div class="ctx"><b class="who">Dein Auftrag auf dem Tablet:</b> ${fmt(t.auftrag)}</div>`;
   if (t.sim) h += `<div class="simstate${G.sim[k] ? ' ok' : ''}">${G.sim[k] ? '✓ Links auf dem Bildschirm geschafft.' : 'Probiere die Schritte zuerst links auf dem Bildschirm aus.'}</div>`;
   h += `<label class="check${G.check[k] ? ' ok' : ''}"><input type="checkbox" data-check="${k}"${G.check[k] ? ' checked' : ''}> Auf meinem Tablet erledigt</label>`;
@@ -1255,7 +1255,7 @@ const ic = n => typeof ICON[n] === 'function' ? ICON[n]() : ICON[n];
 const DOT9 = '<svg viewBox="0 0 24 24" width="1.4em" height="1.4em">' + [5, 12, 19].flatMap(y => [5, 12, 19].map(x => `<circle cx="${x}" cy="${y}" r="2.1" fill="#5f6368"/>`)).join('') + '</svg>';
 const KIND = { docs:{ app:'docs', label:'Docs', unb:'Unbenanntes Dokument', inh:INHALT.text }, sheets:{ app:'sheets', label:'Sheets', unb:'Unbenannte Tabelle', inh:INHALT.sheet }, slides:{ app:'slides', label:'Präsentationen', unb:'Unbenannte Präsentation', inh:INHALT.slide } };
 const KURS = 'Meine Klasse', LK = 'Deine Lehrkraft';
-const POST = `<p>Liebe Klasse,</p><p>anbei findet ihr das Material und die Abgabemöglichkeiten der heutigen Sitzung. Gebt eure in Goodnotes unterschriebenen Klassenregeln, euer „Novas Tablet“-Zertifikat, eine Textdatei, eine Präsentationsdatei und eine Tabellenkalkulationsdatei nach der Benennungsregel (Jahr-Monat-Tag-Inhalt-Name.Endung, also z. B. 2026-11-23-Textdokument-Name.docx) hier unter Abgabe ab.</p><p>Anhänge: Tablet-Regeln Vertrag (PDF)</p><p>Herzliche Grüße<br>${LK}</p>`;
+const POST = `<p>Liebe Klasse,</p><p>anbei findet ihr das Material und die Abgabemöglichkeiten der heutigen Sitzung. Gebt eure in Goodnotes unterschriebenen Klassenregeln, euer „Rosas Tablet“-Zertifikat, eine Textdatei, eine Präsentationsdatei und eine Tabellenkalkulationsdatei nach der Benennungsregel (Jahr-Monat-Tag-Inhalt-Name.Endung, also z. B. 2026-11-23-Textdokument-Name.docx) hier unter Abgabe ab.</p><p>Anhänge: Tablet-Regeln Vertrag (PDF)</p><p>Herzliche Grüße<br>${LK}</p>`;
 const TASKTITLE = 'Tabletworkshop (Classroom, Goodnotes und Tabletregeln)';
 const topBar = (title, sub, iconName) => `<div class="g-top"><div class="ttl">${iconName ? '<span style="width:1.7em;display:inline-flex">' + ic(iconName) + '</span>' : ''}<span>${title}${sub ? '<span class="sub">' + sub + '</span>' : ''}</span></div><button class="g-dots" data-hit="dots" aria-label="Google-Apps">${DOT9}</button><span class="ava">${esc((G.vn || '?')[0].toUpperCase())}</span></div>`;
 // ---------- Tisch 1B: Bildschirme der installierten Apps ----------
@@ -1398,7 +1398,7 @@ $('#sim').addEventListener('click', e => {
   simWrong++; sWrong();
   if (el){ el.classList.add('shake'); setTimeout(() => el.classList.remove('shake'), 320); }
   const msg = $('#simMsg'); msg.className = 'bad';
-  msg.innerHTML = `<b>Nicht ganz.</b> ${t.sim[simStep].h}${simWrong >= 2 ? ' <small>(Nova hat die richtige Stelle orange markiert.)</small>' : ''}`;
+  msg.innerHTML = `<b>Nicht ganz.</b> ${t.sim[simStep].h}${simWrong >= 2 ? ' <small>(Rosa hat die richtige Stelle orange markiert.)</small>' : ''}`;
   if (simWrong >= 2) markTarget();
 });
 
@@ -1446,7 +1446,7 @@ function renderWerkLeft(){
 }
 function renderWerk(){
   const W = G.werk, top = werkTop();
-  let h = `<div class="ctx"><b class="who">Nova:</b> Diese Werkstatt ist nur eine Hilfe für eure Gruppenarbeit und zählt nicht für das Zertifikat. Sucht euch zwei oder drei Impulse aus, notiert eure Regel und warum sie euch wichtig ist, und markiert die besten mit ★.</div>`;
+  let h = `<div class="ctx"><b class="who">Rosa:</b> Diese Werkstatt ist nur eine Hilfe für eure Gruppenarbeit und zählt nicht für das Zertifikat. Sucht euch zwei oder drei Impulse aus, notiert eure Regel und warum sie euch wichtig ist, und markiert die besten mit ★.</div>`;
   h += `<label style="font-weight:bold">Gruppe <input class="ws-in" data-w="gruppe" maxlength="30" placeholder="z. B. Gruppe 2" value="${esc(W.gruppe || '')}" style="width:12em;margin-left:.4em"></label>`;
   h += `<div class="pruef"><b>Prüffragen für jede Regel</b><ol><li>Ist sie konkret: wer, wann, wo?</li><li>Präzisiert sie eine Grundregel, statt sie abzuschwächen?</li><li>Können sich alle daran halten?</li><li>Wisst ihr, warum sie euch wichtig ist?</li></ol></div>`;
   for (const w of WERK){
@@ -1522,7 +1522,7 @@ function certOps(){
   R(10, 10, 277, 190, 5, TEAL, .6); R(11.8, 11.8, 273.4, 186.4, 3.5, OR, .25);
   R(140, 16, 17, 22, 2, TEAL, .8); L(146.5, 35, 150.5, 35, TEAL, .8); O.push({ t:'circle', x:156, y:19, r:3, col:'#c8364f' });
   T('ZERTIFIKAT', 148.5, 47, 3.6, TW, 'CB', 'center');
-  T('Novas Tablet · Classroom & GoodNotes', 148.5, 58, 9.5, TEAL, 'HB', 'center', 250);
+  T('Rosas Tablet · Classroom & GoodNotes', 148.5, 58, 9.5, TEAL, 'HB', 'center', 250);
   const wer = ((G.vn || '').trim() + ' ' + (G.nn || '').trim()).trim() || '…';
   T(wer, 148.5, 71, 8.5, INK, 'HB', 'center', 230);
   T('hat den Tabletworkshop durchlaufen: Google Classroom, Docs, Sheets, Präsentationen und alle GoodNotes-Werkzeuge 1 bis 24.', 148.5, 79, 3.5, INK, 'H', 'center', 255);
@@ -1535,9 +1535,9 @@ function certOps(){
   T('Regel: Jahr-Monat-Tag-Inhalt-Name · erst nach dem Anhängen auf „Abgeben“ tippen', 27, 168, 3, TW, 'H');
   const datum = new Date().toLocaleDateString('de-DE', { day:'numeric', month:'long', year:'numeric' });
   T(datum, 22, 187, 3.5, TW, 'H'); T('Workshop Tabletklasse', 22, 192.5, 3.5, TW, 'H');
-  T('Nova', 245, 186, 10, '#2b3a6b', 'TBI', 'center');
+  T('Rosa', 245, 186, 10, '#2b3a6b', 'TBI', 'center');
   L(212, 188.5, 278, 188.5, TW, .2);
-  T('Nova, Tablet-Coach der Raumstation', 245, 193.5, 3.5, TW, 'H', 'center');
+  T('Rosa, Tablet-Coach der Raumstation', 245, 193.5, 3.5, TW, 'H', 'center');
   return O;
 }
 const textX = o => o.align === 'center' ? o.x - measure(o.s, o.f, o.size) / 2 : o.align === 'right' ? o.x - measure(o.s, o.f, o.size) : o.x;
@@ -1601,7 +1601,7 @@ function certPdf(title){
   FONTS.forEach((f, i) => obj(5 + i, `<< /Type /Font /Subtype /Type1 /BaseFont /${CF[f].pdf} /Encoding /WinAnsiEncoding >>`));
   images.forEach((im, i) => { offs[firstImg + i] = len; add(`${firstImg + i} 0 obj\n<< /Type /XObject /Subtype /Image /Width ${im.w} /Height ${im.h} /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length ${im.jpg.length} >>\nstream\n`); add(im.jpg); add('\nendstream\nendobj\n'); });
   const info = firstImg + images.length;
-  obj(info, `<< /Title (${title.replace(/[^\x20-\x7e]/g, '_').replace(/[()\\]/g, '')}) /Creator (Novas Tablet) >>`);
+  obj(info, `<< /Title (${title.replace(/[^\x20-\x7e]/g, '_').replace(/[()\\]/g, '')}) /Creator (Rosas Tablet) >>`);
   const xref = len, total = info + 1;
   add(`xref\n0 ${total}\n0000000000 65535 f \n` + Array.from({ length:info }, (_, i) => String(offs[i + 1]).padStart(10, '0') + ' 00000 n \n').join(''));
   add(`trailer\n<< /Size ${total} /Root 1 0 R /Info ${info} 0 R >>\nstartxref\n${xref}\n%%EOF\n`);
@@ -1642,8 +1642,8 @@ const HS = [
 function hit(x, y){ for (const h of [...HS].reverse()){ const [bx, by, bw, bh] = h.box(); if (x >= bx && x <= bx + bw && y >= by && y <= by + bh) return h; } return null; }
 function labelFor(h){
   if (!h) return '';
-  if (h.kind === 'rosa') return 'Nova <small>· Tippen: um Rat fragen</small>';
-  if (h.kind === 'poster') return 'Regeltafel <small>· Tippen: Nova erklärt, wie Grundregeln und Klassenregeln zusammenhängen</small>';
+  if (h.kind === 'rosa') return 'Rosa <small>· Tippen: um Rat fragen</small>';
+  if (h.kind === 'poster') return 'Regeltafel <small>· Tippen: Rosa erklärt, wie Grundregeln und Klassenregeln zusammenhängen</small>';
   return esc(h.d.label) + ` <small>· ${h.d.hint ? esc(h.d.hint) + ' · ' : ''}Tippen: hingehen</small>`;
 }
 function setLabel(t){ $('#label').innerHTML = t; }
@@ -1724,7 +1724,7 @@ $('#endCert').onclick = () => { $('#end').hidden = true; openCert(); };
 $('#stClose').onclick = () => closeStation();
 async function intro(){
   await walkTo(560, 800);
-  await say(`Hallo ${G.vn}! Ich bin Nova. Willkommen im Klassenzimmer der Tabletklasse.`);
+  await say(`Hallo ${G.vn}! Ich bin Rosa. Willkommen im Klassenzimmer der Tabletklasse.`);
   await say('Siehst du? Zu Beginn der Stunde sind alle Tablets sicher im Rucksack verstaut. An den Tischen liegen sie flach, mit dem Display gut sichtbar.');
   await say('Tisch 1 gibt es zweimal: 1A übt alles im Browser, 1B mit den Apps auf deinem Tablet und GoodNotes. Wähle einen, beide zählen.');
   await say('Danach geht es an Tisch 2 zu den GoodNotes-Werkzeugen. Tisch 3 hinten links hilft eurer Gruppe bei den Klassenregeln.');
