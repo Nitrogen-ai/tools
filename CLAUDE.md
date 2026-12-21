@@ -70,3 +70,6 @@
 ## Tabletklasse (tabletklasse-workshop.html, rosas-tablet.html)
 - Gebaut aus dem Repo Klassenleitung: `tabletklasse/allgemein/build_allgemein.py` (nie hier von Hand ändern).
 - Lädt Google Fonts (Baloo 2, Orbitron, Share Tech Mono) mit Systemschrift-Rückfall, wie die training-Trainer.
+
+## Sprachregel: Lernen statt Arbeit
+Bei Schülerinnen und Schülern nie „Arbeit“, „arbeiten“, „Arbeitsauftrag“, „Arbeitsblatt“ o. Ä. schreiben, sondern stets „lernen“, „Lernauftrag“, „Lernleistung“, „Lernfortschritte“, „Lernmaterial“ usw. (Nutzerwunsch, 21.12.2026). Gilt für alle Texte an oder über Lernende: Anschreiben, Lernpfade, Aufgabenblätter, Formulare, Feedback-Mails.
